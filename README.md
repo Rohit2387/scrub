@@ -1,4 +1,5 @@
 # scrub
+![scrub demo](demo.gif)
 
 A tiny, zero-dependency C11 CLI pipe that redacts secrets, API keys, JWTs, and high-entropy tokens from terminal output at wire speed—while preserving deterministic hashes so you can still debug logs.
 
