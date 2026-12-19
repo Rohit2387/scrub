@@ -1,0 +1,3 @@
+scrub
+*.o
+.DS_Store
